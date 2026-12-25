@@ -1,4 +1,5 @@
 {
+  "app": { "version": 9, "url": "https://raw.githubusercontent.com/hockleyjp/moja-tv/main/moja-telewizja-1.8.apk" },
   "tiles": [
     { "title": "Radio Maryja", "icon": "radio", "color": "#1D4ED8", "type": "radio",
       "url": "https://radiomaryja.fastcast4u.com/proxy/radiomaryja?mp=/1",
@@ -23,7 +24,7 @@
     { "title": "Fawlty Towers", "icon": "hotel", "color": "#9D174D", "type": "app",
       "url": "https://play.stan.com.au/programs/337380", "show": "Fawlty Towers",
       "packages": ["au.com.stan.and"], "app_name": "Stan" },
-    { "title": "Polecamy", "icon": "star", "color": "#B45309", "type": "suggest",
+    { "title": "Polecamy", "icon": "star", "color": "#0369A1", "type": "suggest",
       "shows": [
         { "title": "Swaci", "type": "app", "url": "https://www.sbs.com.au/ondemand/tv-series/the-matchmakers",
           "show": "the-matchmakers", "packages": ["com.sbs.ondemand.tv"], "app_name": "SBS On Demand" },
