@@ -23,6 +23,6 @@ Edit `tiles.json` and commit to `main`. If the file has a mistake in it, the TV 
    "app": { "version": 10, "url": "https://raw.githubusercontent.com/hockleyjp/moja-tv/main/FILE.apk" }
    ```
 
-The TV asks before installing, and someone there has to press **Update**. It refuses anything that isn't a newer copy of the app with the same signature.
+The next time the big buttons appear, the TV shows a mostly white screen in English. **CANCEL** is selected first, so someone there has to press the **right arrow**, then **OK** on **INSTALL**. If they cancel, the TV asks again after 12 hours. It refuses anything that isn't a newer copy of the app with the same signature.
 
 Never put the signing key here. This page is public.
