@@ -1,5 +1,5 @@
 {
-  "app": { "version": 9, "url": "https://raw.githubusercontent.com/hockleyjp/moja-tv/main/moja-telewizja-1.8.apk" },
+  "app": { "version": 10, "url": "https://raw.githubusercontent.com/hockleyjp/moja-tv/main/moja-telewizja-1.9.apk" },
   "tiles": [
     { "title": "Radio Maryja", "icon": "radio", "color": "#1D4ED8", "type": "radio",
       "url": "https://radiomaryja.fastcast4u.com/proxy/radiomaryja?mp=/1",

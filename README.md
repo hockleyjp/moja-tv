@@ -20,7 +20,7 @@ Edit `tiles.json` and commit to `main`. If the file has a mistake in it, the TV 
 3. Add this to `tiles.json`, next to `"tiles"`, with the new `versionCode` and the file's `raw.githubusercontent.com` address:
 
    ```
-   "app": { "version": 10, "url": "https://raw.githubusercontent.com/hockleyjp/moja-tv/main/FILE.apk" }
+   "app": { "version": 11, "url": "https://raw.githubusercontent.com/hockleyjp/moja-tv/main/FILE.apk" }
    ```
 
 The next time the big buttons appear, the TV shows a mostly white screen in English. **CANCEL** is selected first, so someone there has to press the **right arrow**, then **OK** on **INSTALL**. If they cancel, the TV asks again after 12 hours. It refuses anything that isn't a newer copy of the app with the same signature.
