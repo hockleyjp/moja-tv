@@ -1,0 +1,4 @@
+# The signing key must never be put online.
+*.p12
+*.jks
+*.keystore

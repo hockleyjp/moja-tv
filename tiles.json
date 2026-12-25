@@ -1,0 +1,40 @@
+{
+  "tiles": [
+    { "title": "Radio Maryja", "icon": "radio", "color": "#1D4ED8", "type": "radio",
+      "url": "https://radiomaryja.fastcast4u.com/proxy/radiomaryja?mp=/1",
+      "packages": ["com.radiomaryja"] },
+    { "title": "TV Trwam", "icon": "tv", "color": "#B91C1C", "type": "video",
+      "url": "https://live-ch1.trwam.cf.insyscd.net/out/v1/379e6f72e6ec44ad924e413b18c9d149/trwamtv-live-ch1.m3u8",
+      "packages": ["com.radiomaryja"] },
+    { "title": "Wydarzenia", "icon": "news", "color": "#0F766E", "type": "app",
+      "url": "https://www.sbs.com.au/ondemand/news-series/polish-news",
+      "show": "polish-news", "latest": true,
+      "packages": ["com.sbs.ondemand.tv"], "app_name": "SBS On Demand" },
+    { "title": "Rex", "icon": "dog", "color": "#9A3412", "type": "app",
+      "url": "https://www.sbs.com.au/ondemand/tv-series/rex-vienna-calling",
+      "show": "rex-vienna-calling",
+      "packages": ["com.sbs.ondemand.tv"], "app_name": "SBS On Demand" },
+    { "title": "Call the Midwife", "icon": "bicycle", "color": "#7E22CE", "type": "app",
+      "url": "https://play.stan.com.au/programs/340335", "show": "Call the Midwife",
+      "packages": ["au.com.stan.and"], "app_name": "Stan" },
+    { "title": "Vicar of Dibley", "icon": "church", "color": "#166534", "type": "app",
+      "url": "https://play.stan.com.au/programs/338168", "show": "The Vicar of Dibley",
+      "packages": ["au.com.stan.and"], "app_name": "Stan" },
+    { "title": "Fawlty Towers", "icon": "hotel", "color": "#9D174D", "type": "app",
+      "url": "https://play.stan.com.au/programs/337380", "show": "Fawlty Towers",
+      "packages": ["au.com.stan.and"], "app_name": "Stan" },
+    { "title": "Polecamy", "icon": "star", "color": "#B45309", "type": "suggest",
+      "shows": [
+        { "title": "Swaci", "type": "app", "url": "https://www.sbs.com.au/ondemand/tv-series/the-matchmakers",
+          "show": "the-matchmakers", "packages": ["com.sbs.ondemand.tv"], "app_name": "SBS On Demand" },
+        { "title": "Hudson i Rex", "type": "app", "url": "https://www.sbs.com.au/ondemand/tv-series/hudson-and-rex",
+          "show": "hudson-and-rex", "until": "2027-08-30", "packages": ["com.sbs.ondemand.tv"], "app_name": "SBS On Demand" },
+        { "title": "The Durrells", "type": "app", "url": "https://play.stan.com.au/programs/5032089",
+          "show": "The Durrells", "until": "2027-08-07", "packages": ["au.com.stan.and"], "app_name": "Stan" },
+        { "title": "Pride and Prejudice", "type": "app", "url": "https://play.stan.com.au/programs/337839",
+          "show": "Pride and Prejudice", "until": "2027-07-13", "packages": ["au.com.stan.and"], "app_name": "Stan" },
+        { "title": "Miranda", "type": "app", "url": "https://play.stan.com.au/programs/2804579",
+          "show": "Miranda", "packages": ["au.com.stan.and"], "app_name": "Stan" }
+      ] }
+  ]
+}
